@@ -5,11 +5,11 @@
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
 <head>
   <meta charset="utf-8">
-  <meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+  <meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Running vplanet &mdash; vplot 1.0.6.dev9+gf3b6eb0 documentation</title>
+  <title>Running vplanet &mdash; vplot 1.0.6.dev13+gcde21da90 documentation</title>
   
 
   
@@ -23,12 +23,11 @@
     
       <script type="text/javascript" id="documentation_options" data-url_root="../" src="../_static/documentation_options.js"></script>
         <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
         <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
         <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-        <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
         <script>window.MathJax = {"tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+        <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     
     <script type="text/javascript" src="../_static/js/theme.js"></script>
 
@@ -175,15 +174,15 @@
            <div itemprop="articleBody">
             
   <section id="Running-vplanet">
-<h1>Running <code class="docutils literal notranslate"><span class="pre">vplanet</span></code><a class="headerlink" href="#Running-vplanet" title="Permalink to this headline">¶</a></h1>
+<h1>Running <code class="docutils literal notranslate"><span class="pre">vplanet</span></code><a class="headerlink" href="#Running-vplanet" title="Permalink to this heading">¶</a></h1>
 <section id="Overview">
-<h2>Overview<a class="headerlink" href="#Overview" title="Permalink to this headline">¶</a></h2>
+<h2>Overview<a class="headerlink" href="#Overview" title="Permalink to this heading">¶</a></h2>
 <p>Let’s run <code class="xref py py-class docutils literal notranslate"><span class="pre">vplanet</span></code> on the <a class="reference download internal" download="" href="../_downloads/13d405f24f4c6dfaa7ac4f1f6dc4452b/CircumbinaryOrbit.tar.gz"><code class="xref download docutils literal notranslate"><span class="pre">CircumbinaryOrbit</span></code></a> example.</p>
 <div class="nbinput nblast docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[3]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">vplanet</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">vplanet</span>
 </pre></div>
 </div>
 </div>
@@ -191,10 +190,57 @@
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[4]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">output</span> <span class="o">=</span> <span class="n">vplanet</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="s2">&quot;examples/CircumbinaryOrbit/vpl.in&quot;</span><span class="p">)</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">output</span> <span class="o">=</span> <span class="n">vplanet</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="s2">"examples/CircumbinaryOrbit/vpl.in"</span><span class="p">)</span>
 <span class="n">output</span>
 </pre></div>
 </div>
+</div>
+<div class="nboutput docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area stderr docutils container">
+<div class="highlight"><pre>
+ERROR:Error processing line 51 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 52 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 53 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 54 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 55 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 105 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 106 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 107 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 108 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 109 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 159 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 160 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 161 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 162 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 163 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 213 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 214 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 215 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 216 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 217 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 278 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 279 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 280 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 281 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 282 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 332 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 333 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 334 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 335 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 336 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 386 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 387 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 388 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 389 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 390 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 440 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 441 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 442 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 443 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 444 of kepler16.log: Cannot interpret unit `(null)`.
+</pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[4]:
@@ -226,7 +272,7 @@
 <p>The properties <code class="xref py py-obj docutils literal notranslate"><span class="pre">sysname</span></code>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">bodies</span></code>, and <code class="xref py py-obj docutils literal notranslate"><span class="pre">path</span></code> are just strings, but <code class="xref py py-obj docutils literal notranslate"><span class="pre">log</span></code> is a <code class="xref py py-class docutils literal notranslate"><span class="pre">vplanet.Log</span></code> instance and the remaining four are <code class="xref py py-class docutils literal notranslate"><span class="pre">vplanet.Body</span></code> instances.</p>
 </section>
 <section id="The-log-file">
-<h2>The log file<a class="headerlink" href="#The-log-file" title="Permalink to this headline">¶</a></h2>
+<h2>The log file<a class="headerlink" href="#The-log-file" title="Permalink to this heading">¶</a></h2>
 <p>Let’s peek at <code class="xref py py-obj docutils literal notranslate"><span class="pre">log</span></code>:</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[6]:
@@ -270,7 +316,7 @@
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">member</span> <span class="ow">in</span> <span class="n">log</span><span class="o">.</span><span class="n">header</span><span class="o">.</span><span class="n">members</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{}</span><span class="s2">: </span><span class="si">{}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">member</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">log</span><span class="o">.</span><span class="n">header</span><span class="p">,</span> <span class="n">member</span><span class="p">)))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{}</span><span class="s2">: </span><span class="si">{}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">member</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">log</span><span class="o">.</span><span class="n">header</span><span class="p">,</span> <span class="n">member</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
@@ -279,7 +325,7 @@
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-Executable: /usr/share/miniconda/envs/vplot/bin/vplanet
+Executable: /opt/hostedtoolcache/Python/3.11.18/x64/bin/vplanet
 Version: Unknown
 SystemName: kepler16
 PrimaryInputFile: vpl.in
@@ -320,7 +366,7 @@ MinimumValueOfEccAndObl: 1e-10
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&#39;/usr/share/miniconda/envs/vplot/bin/vplanet&#39;
+&#39;/opt/hostedtoolcache/Python/3.11.18/x64/bin/vplanet&#39;
 </pre></div></div>
 </div>
 <p>Next, let’s inspect the <code class="xref py py-obj docutils literal notranslate"><span class="pre">initial</span></code> stage of the log file:</p>
@@ -347,7 +393,7 @@ MinimumValueOfEccAndObl: 1e-10
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">member</span> <span class="ow">in</span> <span class="n">log</span><span class="o">.</span><span class="n">initial</span><span class="o">.</span><span class="n">earth</span><span class="o">.</span><span class="n">members</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{}</span><span class="s2">: </span><span class="si">{}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">member</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">log</span><span class="o">.</span><span class="n">initial</span><span class="o">.</span><span class="n">earth</span><span class="p">,</span> <span class="n">member</span><span class="p">)))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{}</span><span class="s2">: </span><span class="si">{}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">member</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">log</span><span class="o">.</span><span class="n">initial</span><span class="o">.</span><span class="n">earth</span><span class="p">,</span> <span class="n">member</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
@@ -362,7 +408,7 @@ Color: 0
 Mass: 5.972186e+24 kg
 Radius: 6378100.0 m
 RadGyra: 0.5
-RotAngMom: 4.416946e+33 kg m2 / sec
+RotAngMom: 4.416946e+33 m2 kg / sec
 BodyType: 0.0
 Density: 5495.038549 kg / m3
 HZLimitDryRunaway: -1.0 m
@@ -373,19 +419,20 @@ HZLimMaxGreenhouse: -1.0
 HZLimEarlyMars: -1.0
 Instellation: -1.0 kg / sec3
 Eccentricity: 0.009302
-OrbEnergy: 0.0 kg m2 / sec2
+OrbEnergy: 0.0 m2 kg / sec2
 MeanMotion: 1.877507e-07 1 / sec
 OrbPeriod: 33905420.0 sec
 SemiMajorAxis: 150905800000.0 m
 CriticalSemiMajorAxis: -1.0 m
 COPP: 0.0
-OrbAngMom: 0.0 kg m2 / sec
+OrbAngMom: 0.0 m2 kg / sec
 ArgP: 3.970693 rad
 Inc: 0.005425 rad
 LongA: 3.112206 rad
 LongP: 0.799715 rad
-TotOrbEnergy: 0.0 kg m2 / sec2
-OrbPotEnergy: 0.0 kg m2 / sec2
+TotOrbEnergy: 0.0 m2 kg / sec2
+OrbPotEnergy: 0.0 m2 kg / sec2
+EscapeVelocity: 11179.91 m / sec
 FreeEcc: 0.03
 FreeInc: 0.005381 rad
 LL13N0: 1.88385e-07 sec
@@ -433,7 +480,7 @@ vplanet.quantity.VPLANETQuantity
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">inc</span> <span class="o">=</span> <span class="n">log</span><span class="o">.</span><span class="n">initial</span><span class="o">.</span><span class="n">earth</span><span class="o">.</span><span class="n">Inc</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">inc</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">inc</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">&quot;deg&quot;</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">inc</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"deg"</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -452,7 +499,7 @@ vplanet.quantity.VPLANETQuantity
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mass</span> <span class="o">=</span> <span class="n">log</span><span class="o">.</span><span class="n">initial</span><span class="o">.</span><span class="n">earth</span><span class="o">.</span><span class="n">Mass</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mass</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">mass</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">&quot;Mearth&quot;</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">mass</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"Mearth"</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -468,7 +515,7 @@ vplanet.quantity.VPLANETQuantity
 <p>Check out the <a class="reference external" href="https://docs.astropy.org/en/stable/units/">astropy documentation</a> for more information on supported units.</p>
 </section>
 <section id="The-bodies">
-<h2>The bodies<a class="headerlink" href="#The-bodies" title="Permalink to this headline">¶</a></h2>
+<h2>The bodies<a class="headerlink" href="#The-bodies" title="Permalink to this heading">¶</a></h2>
 <p>Going back to the <code class="xref py py-obj docutils literal notranslate"><span class="pre">output</span></code> object, let’s inspect its <code class="xref py py-obj docutils literal notranslate"><span class="pre">earth</span></code> member:</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[15]:
@@ -531,14 +578,14 @@ vplanet.quantity.VPLANETQuantity
 </div>
 <div class="output_area docutils container">
 <div class="math notranslate nohighlight">
-$[0.310855,~0.311045,~0.311036,~\dots,~0.310957,~0.310998,~0.311019] \; \mathrm{{}^{\circ}}$</div></div>
+$[0.310855,~0.311045,~0.311036,~\dots,~0.310957,~0.310998,~0.311019]\mathrm{{}^{\circ}}$</div></div>
 </div>
 <p>As before, these are <code class="xref py py-class docutils literal notranslate"><span class="pre">vplanet.Quantity</span></code> instances, which behave like <code class="xref py py-class docutils literal notranslate"><span class="pre">numpy</span></code> arrays except they have units attached.</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[18]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">output</span><span class="o">.</span><span class="n">earth</span><span class="o">.</span><span class="n">Inc</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">&quot;rad&quot;</span><span class="p">))</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">output</span><span class="o">.</span><span class="n">earth</span><span class="o">.</span><span class="n">Inc</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"rad"</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -579,7 +626,7 @@ $[0.310855,~0.311045,~0.311036,~\dots,~0.310957,~0.310998,~0.311019] \; \mathrm{
       
       &copy; Copyright 2019, Rodrigo Luger.
       <span class="lastupdated">
-        Last updated on 2023 Aug 23 at 23:28:06 UTC.
+        Last updated on 2026 Dec 18 at 00:46:34 UTC.
       </span>
 
     </p>

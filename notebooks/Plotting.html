@@ -5,11 +5,11 @@
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
 <head>
   <meta charset="utf-8">
-  <meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+  <meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Plotting vplanet runs &mdash; vplot 1.0.6.dev9+gf3b6eb0 documentation</title>
+  <title>Plotting vplanet runs &mdash; vplot 1.0.6.dev13+gcde21da90 documentation</title>
   
 
   
@@ -23,12 +23,11 @@
     
       <script type="text/javascript" id="documentation_options" data-url_root="../" src="../_static/documentation_options.js"></script>
         <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
         <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
         <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-        <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
         <script>window.MathJax = {"tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+        <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     
     <script type="text/javascript" src="../_static/js/theme.js"></script>
 
@@ -173,28 +172,66 @@
            <div itemprop="articleBody">
             
   <section id="Plotting-vplanet-runs">
-<h1>Plotting <code class="docutils literal notranslate"><span class="pre">vplanet</span></code> runs<a class="headerlink" href="#Plotting-vplanet-runs" title="Permalink to this headline">¶</a></h1>
+<h1>Plotting <code class="docutils literal notranslate"><span class="pre">vplanet</span></code> runs<a class="headerlink" href="#Plotting-vplanet-runs" title="Permalink to this heading">¶</a></h1>
+<section id="Overview">
+<h2>Overview<a class="headerlink" href="#Overview" title="Permalink to this heading">¶</a></h2>
+<p>Let’s plot the results of the <a class="reference download internal" download="" href="../_downloads/13d405f24f4c6dfaa7ac4f1f6dc4452b/CircumbinaryOrbit.tar.gz"><code class="xref download docutils literal notranslate"><span class="pre">CircumbinaryOrbit</span></code></a> example.</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[3]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">vplanet</span>
+
+<span class="n">output</span> <span class="o">=</span> <span class="n">vplanet</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="s2">"examples/CircumbinaryOrbit/vpl.in"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
 <div class="nboutput nblast docutils container">
 <div class="prompt empty docutils container">
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_5298/1180289843.py:5: DeprecationWarning: `set_matplotlib_formats` is deprecated since IPython 7.23, directly use `matplotlib_inline.backend_inline.set_matplotlib_formats()`
-  set_matplotlib_formats(&#39;retina&#39;)
+ERROR:Error processing line 51 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 52 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 53 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 54 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 55 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 105 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 106 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 107 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 108 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 109 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 159 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 160 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 161 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 162 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 163 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 213 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 214 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 215 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 216 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 217 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 278 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 279 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 280 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 281 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 282 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 332 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 333 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 334 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 335 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 336 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 386 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 387 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 388 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 389 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 390 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 440 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 441 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 442 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 443 of kepler16.log: Cannot interpret unit `(null)`.
+ERROR:Error processing line 444 of kepler16.log: Cannot interpret unit `(null)`.
 </pre></div></div>
-</div>
-<section id="Overview">
-<h2>Overview<a class="headerlink" href="#Overview" title="Permalink to this headline">¶</a></h2>
-<p>Let’s plot the results of the <a class="reference download internal" download="" href="../_downloads/13d405f24f4c6dfaa7ac4f1f6dc4452b/CircumbinaryOrbit.tar.gz"><code class="xref download docutils literal notranslate"><span class="pre">CircumbinaryOrbit</span></code></a> example.</p>
-<div class="nbinput nblast docutils container">
-<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[3]:
-</pre></div>
-</div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">vplanet</span>
-
-<span class="n">output</span> <span class="o">=</span> <span class="n">vplanet</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="s2">&quot;examples/CircumbinaryOrbit/vpl.in&quot;</span><span class="p">)</span>
-</pre></div>
-</div>
 </div>
 <p>Let’s grab the <code class="xref py py-obj docutils literal notranslate"><span class="pre">Eccentricity</span></code> arrays for both planets in the simulation. For more details on this, see the tutorial on <a class="reference internal" href="GetOutput.html"><span class="doc">get_output</span></a>.</p>
 <div class="nbinput nblast docutils container">
@@ -212,8 +249,8 @@
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[5]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
-<span class="kn">import</span> <span class="nn">vplot</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">vplot</span>
 </pre></div>
 </div>
 </div>
@@ -226,19 +263,11 @@
 </pre></div>
 </div>
 </div>
-<div class="nboutput docutils container">
-<div class="prompt empty docutils container">
-</div>
-<div class="output_area stderr docutils container">
-<div class="highlight"><pre>
-WARNING: AstropyDeprecationWarning: support for accessing str attributes such as &#39;title&#39; from PhysicalType instances is deprecated since 4.3 and will be removed in a subsequent release. [astropy.units.physical]
-</pre></div></div>
-</div>
 <div class="nboutput nblast docutils container">
 <div class="prompt empty docutils container">
 </div>
 <div class="output_area docutils container">
-<img alt="../_images/notebooks_Plotting_10_1.png" class="no-scaled-link" src="../_images/notebooks_Plotting_10_1.png" style="width: 628px; height: 427px;" />
+<img alt="../_images/notebooks_Plotting_10_0.png" class="no-scaled-link" src="../_images/notebooks_Plotting_10_0.png" style="width: 630px; height: 429px;" />
 </div>
 </div>
 <p>Note how <a class="reference internal" href="../api.html#module-vplot" title="vplot"><code class="xref py py-obj docutils literal notranslate"><span class="pre">vplot</span></code></a> automatically added axes labels and a legend, without any input from the user. There is a lot of functionality built into the plotting in <a class="reference internal" href="../api.html#module-vplot" title="vplot"><code class="xref py py-obj docutils literal notranslate"><span class="pre">vplot</span></code></a>, so make sure to try it out.</p>
@@ -274,7 +303,7 @@ WARNING: AstropyDeprecationWarning: support for accessing str attributes such as
       
       &copy; Copyright 2019, Rodrigo Luger.
       <span class="lastupdated">
-        Last updated on 2023 Aug 23 at 23:28:06 UTC.
+        Last updated on 2026 Dec 18 at 00:46:34 UTC.
       </span>
 
     </p>

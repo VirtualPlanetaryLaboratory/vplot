@@ -5,11 +5,11 @@
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
 <head>
   <meta charset="utf-8">
-  <meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+  <meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>API &mdash; vplot 1.0.6.dev9+gf3b6eb0 documentation</title>
+  <title>API &mdash; vplot 1.0.6.dev13+gcde21da90 documentation</title>
   
 
   
@@ -23,9 +23,8 @@
     
       <script type="text/javascript" id="documentation_options" data-url_root="./" src="_static/documentation_options.js"></script>
         <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-        <script src="_static/jquery.js"></script>
-        <script src="_static/underscore.js"></script>
         <script src="_static/doctools.js"></script>
+        <script src="_static/sphinx_highlight.js"></script>
         <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     
     <script type="text/javascript" src="_static/js/theme.js"></script>
@@ -89,7 +88,14 @@
               <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="examples.html">Examples and tutorials</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">API</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">API</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#vplot.VPLOTFigure"><code class="docutils literal notranslate"><span class="pre">VPLOTFigure</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#vplot.VPLOTFigure.set"><code class="docutils literal notranslate"><span class="pre">VPLOTFigure.set()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#vplot.auto_plot"><code class="docutils literal notranslate"><span class="pre">auto_plot()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/VirtualPlanetaryLaboratory/vplot">Github</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/VirtualPlanetaryLaboratory/vplot/issues">Submit an issue</a></li>
 </ul>
@@ -158,10 +164,10 @@
            <div itemprop="articleBody">
             
   <section id="module-vplot">
-<span id="api"></span><h1>API<a class="headerlink" href="#module-vplot" title="Permalink to this headline">¶</a></h1>
+<span id="api"></span><h1>API<a class="headerlink" href="#module-vplot" title="Permalink to this heading">¶</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="vplot.VPLOTFigure">
-<em class="property"><span class="pre">class</span> </em><span class="sig-prename descclassname"><span class="pre">vplot.</span></span><span class="sig-name descname"><span class="pre">VPLOTFigure</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_label_length</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">40</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mpl_units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xlog</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ylog</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">auto_legend</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#vplot.VPLOTFigure" title="Permalink to this definition">¶</a></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">vplot.</span></span><span class="sig-name descname"><span class="pre">VPLOTFigure</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_label_length</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">40</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mpl_units</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xlog</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ylog</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">auto_legend</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#vplot.VPLOTFigure" title="Permalink to this definition">¶</a></dt>
 <dd><p>A <code class="docutils literal notranslate"><span class="pre">vplot</span></code> figure object, a subclass of <code class="xref py py-class docutils literal notranslate"><span class="pre">matplotlib.figure.Figure</span></code>.</p>
 <p>This class adds certain functionality to the default <code class="docutils literal notranslate"><span class="pre">matplotlib</span></code> figure
 object, in particular the ability to recognize when <code class="docutils literal notranslate"><span class="pre">vplanet</span></code> quantities
@@ -172,7 +178,7 @@ these can be overridden by setting the axes or legend labels explcitly.</p>
 <p>This class accepts all args and kwargs as <code class="xref py py-class docutils literal notranslate"><span class="pre">matplotlib.figure.Figure</span></code>,
 with support for the following additional keywords:</p>
 <dl class="field-list simple">
-<dt class="field-odd">Parameters</dt>
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>max_label_length</strong> (<em>int</em><em>, </em><em>optional</em>) – If the parameter description is longer
 than this value, the axis will be labeled with the shorter parameter
@@ -189,40 +195,55 @@ raised if the unit conversion fails.</p></li>
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="vplot.VPLOTFigure.set">
-<span class="sig-name descname"><span class="pre">set</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="pre">*</span></em>, <em class="sig-param"><span class="pre">agg_filter=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">alpha=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">animated=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">canvas=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">clip_box=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">clip_on=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">clip_path=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">constrained_layout=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">constrained_layout_pads=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">dpi=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">edgecolor=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">facecolor=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">figheight=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">figwidth=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">frameon=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">gid=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">in_layout=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">label=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">layout_engine=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">linewidth=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">mouseover=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">path_effects=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">picker=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">rasterized=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">size_inches=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">sketch_params=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">snap=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">tight_layout=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">transform=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">url=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">visible=&lt;UNSET&gt;</span></em>, <em class="sig-param"><span class="pre">zorder=&lt;UNSET&gt;</span></em><span class="sig-paren">)</span><a class="headerlink" href="#vplot.VPLOTFigure.set" title="Permalink to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">set</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">agg_filter=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">alpha=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">animated=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">canvas=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">clip_box=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">clip_on=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">clip_path=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">constrained_layout=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">constrained_layout_pads=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dpi=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edgecolor=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">facecolor=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">figheight=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">figwidth=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frameon=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gid=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">in_layout=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">label=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">layout_engine=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">linewidth=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mouseover=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">path_effects=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">picker=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rasterized=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">size_inches=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sketch_params=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">snap=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tight_layout=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">transform=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">url=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">visible=&lt;UNSET&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">zorder=&lt;UNSET&gt;</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#vplot.VPLOTFigure.set" title="Permalink to this definition">¶</a></dt>
 <dd><p>Set multiple properties at once.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">a</span><span class="o">=</span><span class="n">A</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="n">B</span><span class="p">,</span> <span class="n">c</span><span class="o">=</span><span class="n">C</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>is equivalent to</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span><span class="o">.</span><span class="n">set_a</span><span class="p">(</span><span class="n">A</span><span class="p">)</span>
+<span class="n">a</span><span class="o">.</span><span class="n">set_b</span><span class="p">(</span><span class="n">B</span><span class="p">)</span>
+<span class="n">a</span><span class="o">.</span><span class="n">set_c</span><span class="p">(</span><span class="n">C</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>In addition to the full property names, aliases are also supported, e.g.
+<code class="docutils literal notranslate"><span class="pre">set(lw=2)</span></code> is equivalent to <code class="docutils literal notranslate"><span class="pre">set(linewidth=2)</span></code>, but it is an error
+to pass both simultaneously.</p>
+<p>The order of the individual setter calls matches the order of parameters
+in <code class="docutils literal notranslate"><span class="pre">set()</span></code>. However, most properties do not depend on each other so
+that order is rarely relevant.</p>
 <p>Supported properties are</p>
 <dl class="simple">
 <dt>Properties:</dt><dd><p>agg_filter: a filter function, which takes a (m, n, 3) float array and a dpi value, and returns a (m, n, 3) array and two offsets from the bottom left corner of the image
-alpha: scalar or None
+alpha: float or None
 animated: bool
 canvas: FigureCanvas
-clip_box: <cite>.Bbox</cite>
+clip_box: <cite>~matplotlib.transforms.BboxBase</cite> or None
 clip_on: bool
 clip_path: Patch or (Path, Transform) or None
 constrained_layout: unknown
 constrained_layout_pads: unknown
 dpi: float
-edgecolor: color
-facecolor: color
+edgecolor: <a href="#id1"><span class="problematic" id="id2">:mpltype:`color`</span></a>
+facecolor: <a href="#id3"><span class="problematic" id="id4">:mpltype:`color`</span></a>
 figheight: float
-figure: <cite>.Figure</cite>
+figure: unknown
 figwidth: float
 frameon: bool
 gid: str
 in_layout: bool
 label: object
-layout_engine: unknown
+layout_engine: {‘constrained’, ‘compressed’, ‘tight’, ‘none’, <cite>.LayoutEngine</cite>, None}
 linewidth: number
 mouseover: bool
-path_effects: <cite>.AbstractPathEffect</cite>
+path_effects: list of <cite>.AbstractPathEffect</cite>
 picker: None or bool or float or callable
 rasterized: bool
 size_inches: (float, float) or float
 sketch_params: (scale: float, length: float, randomness: float)
 snap: bool or None
 tight_layout: unknown
-transform: <cite>.Transform</cite>
+transform: <cite>~matplotlib.transforms.Transform</cite>
 url: str
 visible: bool
 zorder: float</p>
@@ -237,7 +258,7 @@ zorder: float</p>
 <span class="sig-prename descclassname"><span class="pre">vplot.</span></span><span class="sig-name descname"><span class="pre">auto_plot</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'.'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sysname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">group</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'param'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bodies</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">[]</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">[]</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">show</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#vplot.auto_plot" title="Permalink to this definition">¶</a></dt>
 <dd><p>Automatically plot the results of a <code class="xref py py-obj docutils literal notranslate"><span class="pre">vplanet</span></code> run.</p>
 <dl class="field-list simple">
-<dt class="field-odd">Parameters</dt>
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>sysname</strong> (<em>str</em><em>, </em><em>optional</em>) – System name. This is determined automatically,
 unless there are multiple runs in the same <code class="xref py py-obj docutils literal notranslate"><span class="pre">path</span></code>. Defaults
@@ -260,7 +281,7 @@ returns the figures instead.</p></li>
 <a class="reference internal" href="#vplot.VPLOTFigure" title="vplot.VPLOTFigure"><code class="xref py py-class docutils literal notranslate"><span class="pre">vplot.VPLOTFigure</span></code></a>.</p></li>
 </ul>
 </dd>
-<dt class="field-even">Returns</dt>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>If <code class="xref py py-obj docutils literal notranslate"><span class="pre">show</span></code> is False, returns a list of figures.</p>
 </dd>
 </dl>
@@ -290,7 +311,7 @@ returns the figures instead.</p></li>
       
       &copy; Copyright 2019, Rodrigo Luger.
       <span class="lastupdated">
-        Last updated on 2023 Aug 23 at 23:28:06 UTC.
+        Last updated on 2026 Dec 18 at 00:46:34 UTC.
       </span>
 
     </p>
