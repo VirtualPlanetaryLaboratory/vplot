@@ -12,10 +12,10 @@
    "execution_count": 1,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:21.830507Z",
-     "iopub.status.busy": "2026-12-18T02:46:21.830317Z",
-     "iopub.status.idle": "2026-12-18T02:46:22.216904Z",
-     "shell.execute_reply": "2026-12-18T02:46:22.216108Z"
+     "iopub.execute_input": "2026-12-30T02:21:15.967309Z",
+     "iopub.status.busy": "2026-12-30T02:21:15.967141Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.276435Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.275723Z"
     },
     "tags": [
      "hide_input"
@@ -38,10 +38,10 @@
    "execution_count": 2,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:22.219006Z",
-     "iopub.status.busy": "2026-12-18T02:46:22.218811Z",
-     "iopub.status.idle": "2026-12-18T02:46:22.226266Z",
-     "shell.execute_reply": "2026-12-18T02:46:22.225439Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.277919Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.277739Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.283870Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.283239Z"
     },
     "tags": [
      "hide_input"
@@ -73,10 +73,10 @@
    "execution_count": 3,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:22.227951Z",
-     "iopub.status.busy": "2026-12-18T02:46:22.227789Z",
-     "iopub.status.idle": "2026-12-18T02:46:22.380926Z",
-     "shell.execute_reply": "2026-12-18T02:46:22.380018Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.285018Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.284904Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.402596Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.402031Z"
     }
    },
    "outputs": [],
@@ -89,293 +89,13 @@
    "execution_count": 4,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:22.382610Z",
-     "iopub.status.busy": "2026-12-18T02:46:22.382435Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.212585Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.211753Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.404343Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.404185Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.913735Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.913080Z"
     }
    },
    "outputs": [
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 51 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 52 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 53 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 54 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 55 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 105 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 106 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 107 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 108 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 109 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 159 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 160 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 161 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 162 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 163 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 213 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 214 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 215 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 216 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 217 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 278 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 279 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 280 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 281 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 282 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 332 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 333 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 334 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 335 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 336 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 386 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 387 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 388 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 389 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 390 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 440 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 441 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 442 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 443 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
-    {
-     "name": "stderr",
-     "output_type": "stream",
-     "text": [
-      "ERROR:Error processing line 444 of kepler16.log: Cannot interpret unit `(null)`.\n"
-     ]
-    },
     {
      "data": {
       "text/plain": [
@@ -406,10 +126,10 @@
    "execution_count": 5,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.214292Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.214131Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.217886Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.217123Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.915043Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.914919Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.917735Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.917239Z"
     }
    },
    "outputs": [
@@ -458,10 +178,10 @@
    "execution_count": 6,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.219567Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.219379Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.222776Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.222029Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.919133Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.919009Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.921624Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.921096Z"
     }
    },
    "outputs": [
@@ -495,10 +215,10 @@
    "execution_count": 7,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.224586Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.224371Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.227971Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.227235Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.922870Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.922754Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.925516Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.924909Z"
     }
    },
    "outputs": [
@@ -531,10 +251,10 @@
    "execution_count": 8,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.229559Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.229376Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.233069Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.232267Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.926625Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.926493Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.929400Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.928830Z"
     }
    },
    "outputs": [
@@ -588,10 +308,10 @@
    "execution_count": 9,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.235358Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.235202Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.238582Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.237840Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.930519Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.930395Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.933189Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.932569Z"
     }
    },
    "outputs": [
@@ -624,10 +344,10 @@
    "execution_count": 10,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.240302Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.240161Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.243658Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.242860Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.934291Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.934147Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.936807Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.936236Z"
     }
    },
    "outputs": [
@@ -660,10 +380,10 @@
    "execution_count": 11,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.245158Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.245019Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.249464Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.248486Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.937854Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.937738Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.940998Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.940403Z"
     }
    },
    "outputs": [
@@ -681,11 +401,11 @@
       "BodyType: 0.0\n",
       "Density: 5495.038549 kg / m3\n",
       "HZLimitDryRunaway: -1.0 m\n",
-      "HZLimRecVenus: -1.0\n",
-      "HZLimRunaway: -1.0\n",
-      "HZLimMoistGreenhouse: -1.0\n",
-      "HZLimMaxGreenhouse: -1.0\n",
-      "HZLimEarlyMars: -1.0\n",
+      "HZLimRecVenus: -1.0 m\n",
+      "HZLimRunaway: -1.0 m\n",
+      "HZLimMoistGreenhouse: -1.0 m\n",
+      "HZLimMaxGreenhouse: -1.0 m\n",
+      "HZLimEarlyMars: -1.0 m\n",
       "Instellation: -1.0 kg / sec3\n",
       "Eccentricity: 0.009302\n",
       "OrbEnergy: 0.0 m2 kg / sec2\n",
@@ -752,10 +472,10 @@
    "execution_count": 12,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.250935Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.250749Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.254434Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.253543Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.942142Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.942023Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.944679Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.944200Z"
     }
    },
    "outputs": [
@@ -788,10 +508,10 @@
    "execution_count": 13,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.255901Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.255744Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.259366Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.258436Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.945960Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.945854Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.948136Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.947669Z"
     }
    },
    "outputs": [
@@ -815,10 +535,10 @@
    "execution_count": 14,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.260793Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.260653Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.264185Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.263257Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.949395Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.949279Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.951596Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.951031Z"
     }
    },
    "outputs": [
@@ -867,10 +587,10 @@
    "execution_count": 15,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.265659Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.265518Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.269068Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.268210Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.952684Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.952568Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.955299Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.954760Z"
     }
    },
    "outputs": [
@@ -903,10 +623,10 @@
    "execution_count": 16,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.270560Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.270374Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.273986Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.273081Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.956398Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.956282Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.958886Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.958367Z"
     }
    },
    "outputs": [
@@ -950,10 +670,10 @@
    "execution_count": 17,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.275354Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.275214Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.279105Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.278332Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.959981Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.959866Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.963168Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.962621Z"
     }
    },
    "outputs": [
@@ -990,10 +710,10 @@
    "execution_count": 18,
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-12-18T02:46:23.280735Z",
-     "iopub.status.busy": "2026-12-18T02:46:23.280594Z",
-     "iopub.status.idle": "2026-12-18T02:46:23.283712Z",
-     "shell.execute_reply": "2026-12-18T02:46:23.282787Z"
+     "iopub.execute_input": "2026-12-30T02:21:16.964278Z",
+     "iopub.status.busy": "2026-12-30T02:21:16.964138Z",
+     "iopub.status.idle": "2026-12-30T02:21:16.966830Z",
+     "shell.execute_reply": "2026-12-30T02:21:16.966236Z"
     }
    },
    "outputs": [
