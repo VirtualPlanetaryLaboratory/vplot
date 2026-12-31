@@ -352,7 +352,9 @@ class VPLOTFigure(Figure):
         if self._update_on_draw:
             self._add_labels()
             self._format_axes()
-            self.tight_layout()
+            # Let Matplotlib run its configured layout during draw.
+            if not (self.get_constrained_layout() or self.get_tight_layout()):
+                self.tight_layout()
             self._update_on_draw = False
         super().draw(*args, **kwargs)
 
@@ -368,7 +370,7 @@ mpl_figure = matplotlib.pyplot.figure
 
 
 def figure_wrapper(*args, FigureClass=VPLOTFigure, **kwargs):
-    return mpl_figure(*args, FigureClass=VPLOTFigure, **kwargs)
+    return mpl_figure(*args, FigureClass=FigureClass, **kwargs)
 
 
 matplotlib.pyplot.figure = figure_wrapper
