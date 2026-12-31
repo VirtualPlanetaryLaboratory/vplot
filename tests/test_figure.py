@@ -145,4 +145,35 @@ def test_unitless():
         plt.plot(np.linspace(0, 1, 100), np.ones(100))
 
 
+def test_explicit_figure_class():
+    class CustomFigure(matplotlib.figure.Figure):
+        pass
+
+    fig = plt.figure(FigureClass=CustomFigure)
+    try:
+        assert isinstance(fig, CustomFigure)
+    finally:
+        plt.close(fig)
+
+
+def test_constrained_layout_with_colorbar():
+    fig, ax = plt.subplots(constrained_layout=True)
+    try:
+        fig.colorbar(ax.imshow([[1, 2], [3, 4]]), ax=ax)
+        fig.canvas.draw()
+        assert fig.get_constrained_layout()
+    finally:
+        plt.close(fig)
+
+
+def test_tight_layout_stays_enabled():
+    fig, ax = plt.subplots(tight_layout=True)
+    try:
+        ax.plot([0, 1], [1, 0])
+        fig.canvas.draw()
+        assert fig.get_tight_layout()
+    finally:
+        plt.close(fig)
+
+
 # TODO: test scatter
